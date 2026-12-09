@@ -49,4 +49,4 @@ Os testes verificam se cada categoria retorna corretamente seu nome e se o gêne
 
 - Java
 - JUnit 5
-- Programação Orientada a Objetos****
+- Programação Orientada a Objetos
